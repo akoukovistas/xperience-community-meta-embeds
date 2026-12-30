@@ -78,7 +78,7 @@ internal sealed class ProfileHtmlSanitizer : HtmlSanitizer
         {
             AllowedTags = new HashSet<string>(profile.Tags, StringComparer.OrdinalIgnoreCase),
             AllowedAttributes = new HashSet<string>(profile.Attributes, StringComparer.OrdinalIgnoreCase),
-            AllowedCssClasses = new HashSet<string>(profile.Classes, StringComparer.Ordinal),
+            AllowedClasses = new HashSet<string>(profile.Classes, StringComparer.Ordinal),
             AllowedCssProperties = new HashSet<string>(EmbedSanitizerProfile.AllowedCssProperties, StringComparer.OrdinalIgnoreCase),
             AllowedAtRules = new HashSet<CssRuleType>(),
             AllowedSchemes = new HashSet<string>(StringComparer.OrdinalIgnoreCase) { Uri.UriSchemeHttps },

@@ -7,6 +7,11 @@ All notable changes to this project are documented here. The format follows
 
 ### Changed
 
+- Align the unreleased package with Xperience by Kentico 31.11.0, including its AngleSharp 1.10.1 and
+  HtmlSanitizer 10.0.1120 dependencies and HtmlSanitizer's AngleSharp.Css 1.3.1 dependency. This raises the
+  minimum supported Xperience version for the next release. Refresh the analyzer and test tooling while keeping
+  NUnit 3.14, and regenerate both project lock files together. Adapt to HtmlSanitizer 10's renamed class
+  allowlist API without relaxing the sanitizer's policy.
 - Instagram profile URLs (`instagram.com/{user}`) are no longer matched. Meta's tokenless endpoint rejects every one of
   them, so they are now refused before the network call with a message that says to paste a post or reel link.
 - The oEmbed request to Meta drops the URL's query string, matching the cache key. Two URLs differing only in their
