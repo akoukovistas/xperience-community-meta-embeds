@@ -23,7 +23,7 @@ VS Code, Visual Studio 2022 17.13+ or Rider (anything that opens `.slnx` and hon
 ### Database (only for dogfooding)
 
 The unit tests need no database and no running site. To try the widget for real you need an Xperience by Kentico
-31.8.x site with a SQL Server 2019+ database; see the Xperience documentation for creating one.
+31.11.x site with a SQL Server 2019+ database; see the Xperience documentation for creating one.
 
 ## Build and test
 
@@ -33,7 +33,7 @@ dotnet build --configuration Release --no-restore
 dotnet test  --configuration Release --no-build --filter "TestCategory!=Live"
 ```
 
-Tests are NUnit 3.14 (the version `Kentico.Xperience.Core.Tests` 31.8.3 is compiled against) with NSubstitute.
+Tests are NUnit 3.14 (the version `Kentico.Xperience.Core.Tests` 31.11.0 is compiled against) with NSubstitute.
 
 ### Live contract tests
 
@@ -60,11 +60,13 @@ sanitiser snapshot tests.
 
 Package versions are managed centrally in `Directory.Packages.props`. When you change a version run
 `dotnet restore --force-evaluate` to regenerate the lock files and commit them. `Kentico.Xperience.Core.Tests` must
-stay on exactly the same version as `Kentico.Xperience.WebApp`.
+stay on exactly the same version as `Kentico.Xperience.WebApp`. When bumping them, check the transitive requirements of
+`Kentico.Xperience.Core`, `Kentico.Xperience.WebApp` and `HtmlSanitizer`, and update the explicitly declared
+AngleSharp, AngleSharp.Css and HtmlSanitizer floors together as needed. Run locked restore again before building.
 
 ## Try the widget in a site
 
-1. Reference the project from an Xperience 31.8.x web project:
+1. Reference the project from an Xperience 31.11.x web project:
 
    ```xml
    <ProjectReference Include="..\xperience-community-meta-embeds\src\XperienceCommunity.MetaEmbeds\XperienceCommunity.MetaEmbeds.csproj" />

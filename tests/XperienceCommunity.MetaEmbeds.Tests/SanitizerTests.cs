@@ -412,19 +412,22 @@ public class SanitizerTests
         });
     }
 
-    [Test]
-    public void Mutation_RootClassReplaced_FailsClosed()
+    [TestCase("instagram-medium")]
+    [TestCase("INSTAGRAM-MEDIA")]
+    public void Mutation_RootClassReplaced_FailsClosed(string replacement)
     {
         var raw = TestFixtures.ReadHtml(TestFixtures.InstagramPost)
-            .Replace("class=\"instagram-media\"", "class=\"instagram-medium\"", StringComparison.Ordinal);
+            .Replace("class=\"instagram-media\"", $"class=\"{replacement}\"", StringComparison.Ordinal);
 
         var result = sanitizer.Sanitize(raw, MetaOEmbedEndpoints.Instagram);
+        var root = Parse(result.Html).QuerySelector("blockquote");
 
         Assert.Multiple(() =>
         {
             Assert.That(result.RootElementPresent, Is.False);
-            Assert.That(result.Html, Does.Not.Contain("instagram-medium"), "unknown classes are dropped");
-            Assert.That(result.Html, Does.Contain("<blockquote"), "the markup itself is still returned for logging");
+            Assert.That(result.Html, Does.Not.Contain(replacement), "unknown and differently cased classes are dropped");
+            Assert.That(root, Is.Not.Null, "the markup itself is still returned for logging");
+            Assert.That(root!.HasAttribute("class"), Is.False, "the emptied class attribute is removed");
         });
     }
 

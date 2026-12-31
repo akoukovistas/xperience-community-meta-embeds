@@ -42,7 +42,8 @@ deliberately excluded, is in the [Usage guide](docs/Usage-Guide.md#2-add-the-wid
 | `>= 31.8.0`          | `1.0.0` |
 
 The package targets `net8.0` and references `Kentico.Xperience.WebApp`. Monthly Xperience Refreshes are the support
-expectation; the floor is the Refresh the package was built and verified against.
+expectation; the floor is the Refresh the package was built and verified against. The unreleased main branch targets
+Xperience 31.11.0; the table above describes the published release.
 
 ## Installation
 
