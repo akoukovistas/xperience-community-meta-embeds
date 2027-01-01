@@ -29,15 +29,15 @@
       },
       "Kentico.Xperience.WebApp": {
         "type": "Direct",
-        "requested": "[31.11.0, )",
-        "resolved": "31.11.0",
-        "contentHash": "flAlQq5c7KfnBQZZpIBrOBpPwlZnmTZin3WtwrbtfNALjjfZ4HxUqwdP/MOgmV47b+YnMvnM9yf7BtrWMDdXfQ==",
+        "requested": "[31.11.1, )",
+        "resolved": "31.11.1",
+        "contentHash": "Fv9t98vdtaBCeZ2+GrfXmn0FQ9q93SMpFXzoOK4WExWkhmr/n5SExycYrwGYLKlqAEsf1fNxmcjR2Tn12QvAJA==",
         "dependencies": {
           "CommandLineParser": "2.9.1",
           "HotChocolate.AspNetCore": "15.1.21",
           "HotChocolate.Data": "15.1.21",
           "HtmlSanitizer": "10.0.1120",
-          "Kentico.Xperience.Core": "[31.11.0]",
+          "Kentico.Xperience.Core": "[31.11.1]",
           "Microsoft.AspNetCore.Components": "8.0.34",
           "Microsoft.Extensions.Caching.Memory": "9.0.23",
           "Microsoft.Extensions.FileProviders.Embedded": "8.0.34"
@@ -428,8 +428,8 @@
       },
       "Kentico.Xperience.Core": {
         "type": "Transitive",
-        "resolved": "31.11.0",
-        "contentHash": "IYfnbb3Q/dWe8mVgdwwDtr8ax/8NP0qCtuqvK9tQpdBoiqSRtMQtfyxiSV3VAAzr88iYopfjCFLsPa/xqf5+MQ==",
+        "resolved": "31.11.1",
+        "contentHash": "9zMUMO8ZdnuYXUHq7WUHPBKGBWmPLDrmpP3B+o06dqiuzETclSNwPP56qn08uW067zwN1GA4fM4SF6pqiuI9hg==",
         "dependencies": {
           "AngleSharp": "1.10.1",
           "Kentico.Aira.Client": "6.1.0",
