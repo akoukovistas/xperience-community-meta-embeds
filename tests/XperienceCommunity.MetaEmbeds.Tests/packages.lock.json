@@ -16,11 +16,11 @@
       },
       "Kentico.Xperience.Core.Tests": {
         "type": "Direct",
-        "requested": "[31.11.0, )",
-        "resolved": "31.11.0",
-        "contentHash": "2nuaCAYqmGEOfn2lmfPgFjt7htwjx6R+3BCorZDv+ddo5Th1x99rWZcAlEw6O2Y1EMXfQWPbNzgjfzRNReW/pA==",
+        "requested": "[31.11.1, )",
+        "resolved": "31.11.1",
+        "contentHash": "iMXV1fTB0Wsm2LzTsC1hKSSHW+3cX6BFZTyTpbNAtgvo1W9sikaOEqsLWXnYAO8AiGfPmAWAHnNpowcXnic/Aw==",
         "dependencies": {
-          "Kentico.Xperience.Core": "[31.11.0]",
+          "Kentico.Xperience.Core": "[31.11.1]",
           "NUnit": "3.14.0",
           "Newtonsoft.Json": "13.0.4",
           "System.Configuration.ConfigurationManager": "9.0.23"
@@ -465,8 +465,8 @@
       },
       "Kentico.Xperience.Core": {
         "type": "Transitive",
-        "resolved": "31.11.0",
-        "contentHash": "IYfnbb3Q/dWe8mVgdwwDtr8ax/8NP0qCtuqvK9tQpdBoiqSRtMQtfyxiSV3VAAzr88iYopfjCFLsPa/xqf5+MQ==",
+        "resolved": "31.11.1",
+        "contentHash": "9zMUMO8ZdnuYXUHq7WUHPBKGBWmPLDrmpP3B+o06dqiuzETclSNwPP56qn08uW067zwN1GA4fM4SF6pqiuI9hg==",
         "dependencies": {
           "AngleSharp": "1.10.1",
           "Kentico.Aira.Client": "6.1.0",
